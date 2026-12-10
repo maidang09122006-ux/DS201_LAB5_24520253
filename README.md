@@ -1,6 +1,6 @@
 # DS201 - Lab 5: Transformer Encoder cho phân loại và gán nhãn chuỗi
 
-Bài làm nằm trong một notebook: `Lab5_24520253.ipynb` (đã chạy xong, giữ nguyên output). Báo cáo ngắn: `BaoCao_Lab5_24520253.pdf`.
+Bài làm nằm trong một notebook: `Lab5_24520253.ipynb` (đã chạy xong trên Kaggle, giữ nguyên output). Báo cáo: `BaoCao.pdf`.
 
 | Bài | Nội dung | Vị trí trong notebook |
 |---|---|---|
