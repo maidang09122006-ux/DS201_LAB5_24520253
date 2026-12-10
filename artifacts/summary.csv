@@ -1,0 +1,5 @@
+Bài,Độ đo,F1 dev,F1 test,Số tham số,Giây/epoch,Epoch chọn
+Bài 1. Phân loại domain,macro-F1,0.853,0.8736,3076612,3.1,7
+Bài 2. NER,F1 thực thể,0.6697,0.6521,2985493,3.3,13
+"Bài 3*. Phân loại domain, không PE",macro-F1,0.8628,0.8768,3076612,3.6,5
+"Bài 3*. NER, không PE",F1 thực thể,0.6798,0.6681,2985493,3.5,14
